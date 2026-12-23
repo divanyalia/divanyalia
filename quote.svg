@@ -1,0 +1,7 @@
+<svg width="800" height="145" viewBox="0 0 800 145" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <rect width="800" height="145" rx="12" fill="#151421" />
+  <text x="36" y="64" font-family="Segoe UI, Ubuntu, -apple-system, sans-serif" font-size="22" font-style="italic">
+    <tspan fill="#F4C430" font-weight="bold">“</tspan><tspan fill="#7CE8FF">There are no solutions, only trade-offs.</tspan><tspan fill="#F4C430" font-weight="bold">”</tspan>
+  </text>
+  <text x="760" y="110" text-anchor="end" font-family="Segoe UI, Ubuntu, -apple-system, sans-serif" font-size="18" font-style="italic" font-weight="600" fill="#F05672">- Thomas Sowell</text>
+</svg>
