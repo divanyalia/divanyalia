@@ -1,9 +1,9 @@
 <h1>Hi! 👋 My name is Divany</h1>
-<h3>Agricultural Economics & Agribusiness Student @ UGM 🌱</h3>
+<h3>Agricultural Economics & Agribusiness Student at Universitas Gadjah Mada 🌱</h3>
 
 ## 💫 About Me:
 
-I'm a final-year **Agricultural Economics and Agribusiness (EPA)** student at UGM. Most people just see food on the table, while I spend way too much time thinking about the production, supply chains, prices, marketing, policies, and people behind it.
+I'm a final-year **Agricultural Economics and Agribusiness** student at Universitas Gadjah Mada. Most people just see food on the table, while I spend way too much time thinking about the production, supply chains, prices, marketing, policies, and people behind it.
 
 Studying economics also taught me one important thing: girl math is just behavioral economics with better branding. 😄
 
