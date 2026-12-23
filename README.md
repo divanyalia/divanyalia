@@ -1,13 +1,16 @@
-<h1>Hi! 👋 My name is Annisa Divany Amalia</h1>
+<h1>Hi! 👋 My name is Divany</h1>
 <h3>Agricultural Economics & Agribusiness Student @ UGM 🌱</h3>
 
 ## 💫 About Me:
 
-Final-year **Agricultural Economics and Agribusiness (EPA)** student at UGM who enjoys looking at how economic reasoning and agribusiness management work together as one connected system.
+I'm a final-year **Agricultural Economics and Agribusiness (EPA)** student at UGM. Most people just see food on the table, while I spend way too much time thinking about the production, supply chains, prices, marketing, policies, and people behind it.
 
-- 🔭 Currently wrapping up my undergraduate thesis on agribusiness digitalization and consumer-based market research
-- 🤝 Open to collaborating on projects and discussions across agricultural economics and agribusiness—check out my focus areas below!
-- ⚡ Fun fact: Studying economics taught me that girl math is just behavioral economics with better branding
+Studying economics also taught me one important thing: girl math is just behavioral economics with better branding. 😄
+
+### What I'm up to
+
+- Wrapping up my undergraduate thesis on agribusiness digitalization and consumer-based market research.
+- Open to collaborating on projects and discussions across agricultural economics and agribusiness—check out my focus areas below.
 
 ## 📫 How to Reach Me:
 
