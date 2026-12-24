@@ -12,11 +12,6 @@ Funfact, studying economics also taught me one important thing: girl math is jus
 - Wrapping up my undergraduate thesis on agribusiness digitalization and consumer-based market research.
 - Open to collaborating on projects and discussions across agricultural economics and agribusiness management. Check out my focus areas below.
 
-## 📫 How to Reach Me:
-
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://www.linkedin.com/in/ansdivany)
-[![Email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:ansdivany@gmail.com)
-
 ## 📌 Focus Areas:
 
 ![Agricultural Economics](https://img.shields.io/badge/Agricultural_Economics-2E7D32?style=for-the-badge)
@@ -29,6 +24,11 @@ Funfact, studying economics also taught me one important thing: girl math is jus
 ![Supply Chain & Procurement](https://img.shields.io/badge/Supply_Chain_%26_Procurement-1565C0?style=for-the-badge)
 ![Production & Inventory](https://img.shields.io/badge/Production_%26_Inventory-1976D2?style=for-the-badge)
 ![Finance, Business Analysis & Entrepreneurship](https://img.shields.io/badge/Finance%2C_Business_Analysis_%26_Entrepreneurship-00695C?style=for-the-badge)
+
+## 📫 How to Reach Me:
+
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://www.linkedin.com/in/ansdivany)
+[![Email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:ansdivany@gmail.com)
 
 ---
 
