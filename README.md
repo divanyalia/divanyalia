@@ -5,12 +5,12 @@
 
 I'm a final-year **Agricultural Economics and Agribusiness** student at Universitas Gadjah Mada. Most people just see food on the table, while I spend way too much time thinking about the production, supply chains, prices, marketing, policies, and people behind it.
 
-Studying economics also taught me one important thing: girl math is just behavioral economics with better branding. 😄
+Funfact, studying economics also taught me one important thing: girl math is just behavioral economics with better branding. 😄
 
 ### What I'm up to
 
 - Wrapping up my undergraduate thesis on agribusiness digitalization and consumer-based market research.
-- Open to collaborating on projects and discussions across agricultural economics and agribusiness—check out my focus areas below.
+- Open to collaborating on projects and discussions across agricultural economics and agribusiness management. Check out my focus areas below.
 
 ## 📫 How to Reach Me:
 
